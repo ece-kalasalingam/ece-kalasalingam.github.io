@@ -11,7 +11,7 @@
       "abstract": {
         "text": "Modern manufacturing's paradigm has changed a lot with the inclusion of optimization and smart manufacturing techniques.",
         "source": "crossref",
-        "fetched_at": "2026-09-20T08:23:41+00:00"
+        "fetched_at": "2026-11-29T11:40:01+00:00"
       }
     },
     {
@@ -69,7 +69,7 @@
       "source": "10th International Conference on Advanced Computing and Communication Systems Icaccs 2024",
       "date": "2024-01-01",
       "doi": "10.1109/ICACCS60874.2024.10717292",
-      "citations": 2,
+      "citations": 3,
       "eid": "2-s2.0-85208605339",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85208605339",
       "abstract": {}
@@ -119,7 +119,7 @@
       "source": "Computers Materials and Continua",
       "date": "2022-01-01",
       "doi": "10.32604/cmc.2022.024109",
-      "citations": 10,
+      "citations": 11,
       "eid": "2-s2.0-85125398690",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85125398690",
       "abstract": {}
@@ -179,7 +179,7 @@
       "source": "International Journal of Imaging Systems and Technology",
       "date": "2020-12-01",
       "doi": "10.1002/ima.22436",
-      "citations": 40,
+      "citations": 41,
       "eid": "2-s2.0-85084198108",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85084198108",
       "abstract": {}

@@ -1,6 +1,16 @@
 {
   "publications": [
     {
+      "title": "Lagrangian-Constrained deep neural network for joint relay selection and power allocation in two-hop AF cooperative networks",
+      "source": "Discover Computing",
+      "date": "2026-12-01",
+      "doi": "10.1007/s10791-026-10671-3",
+      "citations": 0,
+      "eid": "2-s2.0-105052364321",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105052364321",
+      "abstract": {}
+    },
+    {
       "title": "U-Net based landmark detection of facial structures in cephalometric images",
       "source": "Aip Conference Proceedings",
       "date": "2026-03-23",
@@ -95,7 +105,7 @@
       "source": "International Conference on Computational Robotics Testing and Engineering Evaluation Iccrtee 2025",
       "date": "2025-01-01",
       "doi": "10.1109/ICCRTEE64519.2025.11052935",
-      "citations": 0,
+      "citations": 1,
       "eid": "2-s2.0-105012171865",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105012171865",
       "abstract": {}
@@ -145,7 +155,7 @@
       "source": "2024 International Conference on Recent Innovation in Smart and Sustainable Technology Icrisst 2024",
       "date": "2024-01-01",
       "doi": "10.1109/ICRISST59181.2024.10922024",
-      "citations": 0,
+      "citations": 1,
       "eid": "2-s2.0-105001663338",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105001663338",
       "abstract": {}
@@ -175,7 +185,7 @@
       "source": "IETE Journal of Research",
       "date": "2024-01-01",
       "doi": "10.1080/03772063.2023.2298510",
-      "citations": 22,
+      "citations": 25,
       "eid": "2-s2.0-85187435652",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85187435652",
       "abstract": {}
@@ -288,6 +298,16 @@
       "citations": 1,
       "eid": "2-s2.0-85046666274",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85046666274",
+      "abstract": {}
+    },
+    {
+      "title": "Design of efficient massive MIMO for 5G systems-Present and past: A review",
+      "source": "Proceedings of 2017 International Conference on Intelligent Computing and Control I2c2 2017",
+      "date": "2017-07-02",
+      "doi": "10.1109/I2C2.2017.8321950",
+      "citations": 9,
+      "eid": "2-s2.0-85049725669",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/85049725669",
       "abstract": {}
     },
     {

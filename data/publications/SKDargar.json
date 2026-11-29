@@ -1,6 +1,36 @@
 {
   "publications": [
     {
+      "title": "Thermally Engineered Ag Nanostructures on Flexible PVA Films for SERS Applications",
+      "source": "Plasmonics",
+      "date": "2026-10-01",
+      "doi": "10.1007/s11468-026-03452-7",
+      "citations": 0,
+      "eid": "2-s2.0-105049904074",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105049904074",
+      "abstract": {}
+    },
+    {
+      "title": "Enhanced reliability in wireless sensor networks: federated learning with Bayesian weighted random forest for secure and privacy-preserving threat detection",
+      "source": "Wireless Networks",
+      "date": "2026-10-01",
+      "doi": "10.1007/s11276-025-03977-5",
+      "citations": 2,
+      "eid": "2-s2.0-105008578170",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105008578170",
+      "abstract": {}
+    },
+    {
+      "title": "Thermal Imaging and Computational Intelligence Techniques in Disease Detection",
+      "source": "Thermal Imaging and Computational Intelligence Techniques in Disease Detection",
+      "date": "2026-01-01",
+      "doi": "10.1201/9781003585268",
+      "citations": 0,
+      "eid": "2-s2.0-105050798217",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105050798217",
+      "abstract": {}
+    },
+    {
       "title": "Design and Development of Control Logic Circuit for Autonomous Powerloom Management in Textile Production",
       "source": "International Conference on Signal Systems and Computing for Next Gen Automation Icsscna 2026 Proceedings",
       "date": "2026-01-01",
@@ -11,16 +41,6 @@
       "abstract": {}
     },
     {
-      "title": "Thermally Engineered Ag Nanostructures on Flexible PVA Films for SERS Applications",
-      "source": "Plasmonics",
-      "date": "2026-01-01",
-      "doi": "10.1007/s11468-026-03452-7",
-      "citations": 0,
-      "eid": "2-s2.0-105049904074",
-      "link": "https://api.elsevier.com/content/abstract/scopus_id/105049904074",
-      "abstract": {}
-    },
-    {
       "title": "DESIGN OF LOW-POWER CMOS AMPLIFIER FOR BIOMEDICAL APPLICATIONS USING CADENCE VIRTUOSO",
       "source": "Icdcs 2026 2026 8th International Conference on Devices Circuits and Systems",
       "date": "2026-01-01",
@@ -28,6 +48,16 @@
       "citations": 0,
       "eid": "2-s2.0-105041483815",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105041483815",
+      "abstract": {}
+    },
+    {
+      "title": "Preface",
+      "source": "Thermal Imaging and Computational Intelligence Techniques in Disease Detection",
+      "date": "2026-01-01",
+      "doi": "",
+      "citations": 0,
+      "eid": "2-s2.0-105050684089",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105050684089",
       "abstract": {}
     },
     {
@@ -48,6 +78,16 @@
       "citations": 0,
       "eid": "2-s2.0-105036951266",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105036951266",
+      "abstract": {}
+    },
+    {
+      "title": "Interconnect Thermal Path Governs Inter-Tier Heat Coupling, Bias-Stress Lifetime, and Retention Drift in Stacked BEOL IGZO Transistors",
+      "source": "IEEE Access",
+      "date": "2026-01-01",
+      "doi": "10.1109/ACCESS.2026.3755139",
+      "citations": 0,
+      "eid": "2-s2.0-105057905810",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105057905810",
       "abstract": {}
     },
     {
@@ -108,16 +148,6 @@
       "citations": 0,
       "eid": "2-s2.0-105032727332",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105032727332",
-      "abstract": {}
-    },
-    {
-      "title": "Enhanced reliability in wireless sensor networks: federated learning with Bayesian weighted random forest for secure and privacy-preserving threat detection",
-      "source": "Wireless Networks",
-      "date": "2025-01-01",
-      "doi": "10.1007/s11276-025-03977-5",
-      "citations": 3,
-      "eid": "2-s2.0-105008578170",
-      "link": "https://api.elsevier.com/content/abstract/scopus_id/105008578170",
       "abstract": {}
     },
     {
@@ -245,7 +275,7 @@
       "source": "Aip Conference Proceedings",
       "date": "2023-12-11",
       "doi": "10.1063/5.0168879",
-      "citations": 1,
+      "citations": 2,
       "eid": "2-s2.0-85180304192",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85180304192",
       "abstract": {}
@@ -265,7 +295,7 @@
       "source": "Renewable and Sustainable Energy Reviews",
       "date": "2023-08-01",
       "doi": "10.1016/j.rser.2023.113417",
-      "citations": 51,
+      "citations": 54,
       "eid": "2-s2.0-85163009047",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85163009047",
       "abstract": {}
@@ -275,7 +305,7 @@
       "source": "Electronics Switzerland",
       "date": "2023-04-01",
       "doi": "10.3390/electronics12081762",
-      "citations": 16,
+      "citations": 17,
       "eid": "2-s2.0-85156203189",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85156203189",
       "abstract": {}
@@ -415,7 +445,7 @@
       "source": "4th International Conference on Inventive Research in Computing Applications Icirca 2022 Proceedings",
       "date": "2022-01-01",
       "doi": "10.1109/ICIRCA54612.2022.9985021",
-      "citations": 6,
+      "citations": 8,
       "eid": "2-s2.0-85146488143",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85146488143",
       "abstract": {}
@@ -455,7 +485,7 @@
       "source": "2022 International Conference for Advancement in Technology Iconat 2022",
       "date": "2022-01-01",
       "doi": "10.1109/ICONAT53423.2022.9726044",
-      "citations": 8,
+      "citations": 9,
       "eid": "2-s2.0-85127593856",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85127593856",
       "abstract": {}
@@ -505,7 +535,7 @@
       "source": "Proceedings of the 2nd International Conference on Artificial Intelligence and Smart Energy Icais 2022",
       "date": "2022-01-01",
       "doi": "10.1109/ICAIS53314.2022.9742948",
-      "citations": 38,
+      "citations": 39,
       "eid": "2-s2.0-85128190730",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85128190730",
       "abstract": {}

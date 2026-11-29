@@ -1,6 +1,16 @@
 {
   "publications": [
     {
+      "title": "AI-Enabled Diagnostic Systems for Early Identification of Schizophrenia: Trends and Challenges",
+      "source": "Proceedings of 7th International Conference on Smart Systems and Inventive Technology Icssit 2026",
+      "date": "2026-01-01",
+      "doi": "10.1109/ICSSIT69151.2026.11656549",
+      "citations": 0,
+      "eid": "2-s2.0-105049060550",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105049060550",
+      "abstract": {}
+    },
+    {
       "title": "AI-Driven Exam Hall Monitoring System Using Flask and Face Recognition",
       "source": "2026 2nd International Conference on Intelligent Systems for Communication Iot and Security Iciscois 2026",
       "date": "2026-01-01",
@@ -45,7 +55,7 @@
       "source": "2nd International Conference on Artificial Intelligence and Machine Learning Applications Healthcare and Internet of Things Aimla 2024",
       "date": "2024-01-01",
       "doi": "10.1109/AIMLA59606.2024.10531390",
-      "citations": 1,
+      "citations": 2,
       "eid": "2-s2.0-85195120056",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85195120056",
       "abstract": {}
@@ -155,7 +165,7 @@
       "source": "International Journal of Computer Network and Information Security",
       "date": "2023-04-01",
       "doi": "10.5815/ijcnis.2023.02.07",
-      "citations": 3,
+      "citations": 4,
       "eid": "2-s2.0-85153519075",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85153519075",
       "abstract": {}
@@ -171,16 +181,6 @@
       "abstract": {}
     },
     {
-      "title": "Detection of Lung Nodule using Novel Deep Learning Algorithm based on Computed Tomographic Images",
-      "source": "Proceedings of 8th IEEE International Conference on Science Technology Engineering and Mathematics Iconstem 2023",
-      "date": "2023-01-01",
-      "doi": "10.1109/ICONSTEM56934.2023.10142876",
-      "citations": 6,
-      "eid": "2-s2.0-105003852724",
-      "link": "https://api.elsevier.com/content/abstract/scopus_id/105003852724",
-      "abstract": {}
-    },
-    {
       "title": "Experimental Design of a Robotic Ventilator to Support Covid-19 and Related Pandemic Situations",
       "source": "Proceedings of 8th IEEE International Conference on Science Technology Engineering and Mathematics Iconstem 2023",
       "date": "2023-01-01",
@@ -188,6 +188,16 @@
       "citations": 1,
       "eid": "2-s2.0-105003852674",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105003852674",
+      "abstract": {}
+    },
+    {
+      "title": "Detection of Lung Nodule using Novel Deep Learning Algorithm based on Computed Tomographic Images",
+      "source": "Proceedings of 8th IEEE International Conference on Science Technology Engineering and Mathematics Iconstem 2023",
+      "date": "2023-01-01",
+      "doi": "10.1109/ICONSTEM56934.2023.10142876",
+      "citations": 6,
+      "eid": "2-s2.0-105003852724",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105003852724",
       "abstract": {}
     },
     {
@@ -255,7 +265,7 @@
       "source": "2023 IEEE International Conference on Research Methodologies in Knowledge Management Artificial Intelligence and Telecommunication Engineering Rmkmate 2023",
       "date": "2023-01-01",
       "doi": "10.1109/RMKMATE59243.2023.10369546",
-      "citations": 10,
+      "citations": 11,
       "eid": "2-s2.0-85183536045",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85183536045",
       "abstract": {}
@@ -405,7 +415,7 @@
       "source": "Proceedings of the 2022 International Conference on Innovative Computing Intelligent Communication and Smart Electrical Systems Icses 2022",
       "date": "2022-01-01",
       "doi": "10.1109/ICSES55317.2022.9914273",
-      "citations": 56,
+      "citations": 60,
       "eid": "2-s2.0-85141476122",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85141476122",
       "abstract": {}

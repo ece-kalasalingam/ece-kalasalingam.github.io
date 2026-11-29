@@ -55,7 +55,7 @@
       "source": "Proceedings of 5th International Conference on Soft Computing for Security Applications Icscsa 2025",
       "date": "2025-01-01",
       "doi": "10.1109/ICSCSA66339.2025.11170906",
-      "citations": 1,
+      "citations": 2,
       "eid": "2-s2.0-105018453400",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105018453400",
       "abstract": {}
@@ -65,7 +65,7 @@
       "source": "Proceedings of 5th International Conference on Trends in Material Science and Inventive Materials Ictmim 2025",
       "date": "2025-01-01",
       "doi": "10.1109/ICTMIM65579.2025.10988065",
-      "citations": 2,
+      "citations": 3,
       "eid": "2-s2.0-105008011445",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105008011445",
       "abstract": {}
@@ -185,7 +185,7 @@
       "source": "Aip Conference Proceedings",
       "date": "2023-12-11",
       "doi": "10.1063/5.0168879",
-      "citations": 1,
+      "citations": 2,
       "eid": "2-s2.0-85180304192",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85180304192",
       "abstract": {}
@@ -405,7 +405,7 @@
       "source": "2022 2nd International Conference on Advance Computing and Innovative Technologies in Engineering Icacite 2022",
       "date": "2022-01-01",
       "doi": "10.1109/ICACITE53722.2022.9823912",
-      "citations": 16,
+      "citations": 17,
       "eid": "2-s2.0-85135447023",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85135447023",
       "abstract": {}

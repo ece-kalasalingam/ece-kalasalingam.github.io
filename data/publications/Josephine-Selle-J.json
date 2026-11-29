@@ -11,8 +11,28 @@
       "abstract": {
         "text": "Purpose This article presents findings on the relationship between social interactions in remote learning environments and the perceived effectiveness of remote learning. Specifically, it examines the impact of teacher-student interactions and student-student interactions on perceived effectiveness of remote learning, with a focus on how students’ attitudes towards remote education mediate this relationship. Additionally, it explores the moderating effects of cultural context and study form (full-time vs part-time) on these dynamics. Design/methodology/approach A quantitative research design was used, employing a structured survey questionnaire to collect data from a diverse group of students from Poland, India, Indonesia and the UK. The study involved 1,883 students and analysed the data using statistical methods to assess both mediation and moderation effects. The study employed data obtained from a survey of universities in four countries conducted between 2021 and 2022. Findings The results emphasise the significant influence of both teacher-student and student-student interactions on students’ perceptions of the effectiveness of remote learning. Positive attitudes towards remote learning were found to mediate this relationship, amplifying the beneficial effects of social interaction. Furthermore, the study reveals that cultural context and study form moderate these relationships, with varying impacts observed across different cultural backgrounds and study arrangements. The study has implications for theory, research, policy implementation and practice in improving education programs. Research limitations/implications The comparative analysis included only four countries, which may have affected the overall representativeness of the results. Because the study is limited to students from Poland, India, Indonesia and the UK, the findings may not fully capture the diversity of remote learning experiences across other cultural and socioeconomic contexts. As a result, there may be challenges in generalising these findings to all higher education settings globally. Future research is recommended to include a more extensive sample from additional countries and regions to validate the current results and enhance their generalisability. Therefore, it is worth continuing research in this area, considering more countries and potential moderating factors. Originality/value This research contributes original insights into the dynamics of remote learning during a global crisis, offering an understanding of how social interactions, student attitudes and contextual factors shape perceived effectiveness. These findings provide critical guidance for educators, policymakers and institutions seeking to optimise remote education strategies in diverse cultural and educational settings.",
         "source": "crossref",
-        "fetched_at": "2026-09-20T08:24:30+00:00"
+        "fetched_at": "2026-11-29T11:39:37+00:00"
       }
+    },
+    {
+      "title": "Deep Learning Techniques for Diabetic Foot Thermogram Image Classification Based on Thermal Change Index",
+      "source": "Lecture Notes in Electrical Engineering",
+      "date": "2026-01-01",
+      "doi": "10.1007/978-981-95-5835-3_102",
+      "citations": 0,
+      "eid": "2-s2.0-105039436257",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105039436257",
+      "abstract": {}
+    },
+    {
+      "title": "AI Enhanced Intrusion Detection with Facial Biometrics",
+      "source": "Proceedings of 2nd International Conference on Visual Analytics and Data Visualization Icvadv 2026",
+      "date": "2026-01-01",
+      "doi": "10.1109/ICVADV67766.2026.11470381",
+      "citations": 0,
+      "eid": "2-s2.0-105037433521",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105037433521",
+      "abstract": {}
     },
     {
       "title": "Bridging Theory and Practice: Assessing Project and Problem-Based Learning (P2BL) in Undergraduate IoT Course",
@@ -22,11 +42,7 @@
       "citations": 0,
       "eid": "2-s2.0-105030850242",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105030850242",
-      "abstract": {
-        "text": "Engineering education increasingly emphasizes the need for pedagogies that move beyond rote learning to foster problem-solving, teamwork, and innovation. Project and Problem-Based Learning (P2BL) provides such a framework by integrating authentic tasks within the curriculum. This study reports on the design, implementation, and evaluation of P2BL in the IoT Sensors and Devices course for second-year Electronics and Communication Engineering students. A total of 123 students participated, with 60 enrolled in the P2BL section and 63 in a lecture-based control group. The P2BL design included quizzes, laboratory tasks, idea pitching, hackathon participation, and prototype expo evaluation. Comparative quantitative analyses showed that the P2BL group outperformed the control group in quizzes (t(118) = 3.50, p = .001) and laboratory performance (t(118) = 5.80, p &lt; .001), though composite performance indices were comparable. One-sample t-tests against a benchmark of 70/100 indicated that P2BL students significantly exceeded expectations in Pitch (M = 74.2, p = .009), Hackathon (M = 77.0, p &lt; .001), and Prototype Expo (M = 74.9, p &lt; .001). Correlation analysis revealed that Pitch scores were the strongest predictor of Prototype quality (r = 0.80), followed by Lab (r = 0.40), while Quiz showed only a weak association (r = 0.30). Qualitative reflections reinforced these findings, with themes of teamwork, creativity, and applied problem-solving frequently reported. Overall, the study demonstrates that P2BL strengthens conceptual learning while fostering innovation and teamwork and can be embedded within existing curricula without altering syllabus structures.",
-        "source": "crossref",
-        "fetched_at": "2026-09-20T08:24:30+00:00"
-      }
+      "abstract": {}
     },
     {
       "title": "Intelligent Energy Meter with Alerting System",
@@ -36,6 +52,16 @@
       "citations": 2,
       "eid": "2-s2.0-105012203704",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105012203704",
+      "abstract": {}
+    },
+    {
+      "title": "AI-Enabled Smart Irrigation and Crop Health Monitoring System",
+      "source": "Proceedings IEEE 10th International Conference on Smart Structures and Systems Icsss 2025",
+      "date": "2025-01-01",
+      "doi": "10.1109/ICSSS66939.2025.11346281",
+      "citations": 0,
+      "eid": "2-s2.0-105033143374",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105033143374",
       "abstract": {}
     },
     {
@@ -133,7 +159,7 @@
       "source": "Current Medical Imaging",
       "date": "2024-01-01",
       "doi": "10.2174/1573405620666230829150100",
-      "citations": 2,
+      "citations": 4,
       "eid": "2-s2.0-85178162197",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85178162197",
       "abstract": {}
@@ -153,7 +179,7 @@
       "source": "2024 IEEE International Conference on Intelligent Techniques in Control Optimization and Signal Processing Incos 2024 Proceedings",
       "date": "2024-01-01",
       "doi": "10.1109/INCOS59338.2024.10527591",
-      "citations": 2,
+      "citations": 3,
       "eid": "2-s2.0-85194092391",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85194092391",
       "abstract": {}
@@ -173,7 +199,7 @@
       "source": "Proceedings of the 5th International Conference on Data Intelligence and Cognitive Informatics Icdici 2024",
       "date": "2024-01-01",
       "doi": "10.1109/ICDICI62993.2024.10810783",
-      "citations": 0,
+      "citations": 1,
       "eid": "2-s2.0-85216625155",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85216625155",
       "abstract": {}
@@ -193,7 +219,7 @@
       "source": "Proceedings of the 5th International Conference on Smart Electronics and Communication Icosec 2024",
       "date": "2024-01-01",
       "doi": "10.1109/ICOSEC61587.2024.10722762",
-      "citations": 2,
+      "citations": 4,
       "eid": "2-s2.0-85209887200",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85209887200",
       "abstract": {}
@@ -253,7 +279,7 @@
       "source": "Idciot 2023 International Conference on Intelligent Data Communication Technologies and Internet of Things Proceedings",
       "date": "2023-01-01",
       "doi": "10.1109/IDCIoT56793.2023.10053451",
-      "citations": 1,
+      "citations": 2,
       "eid": "2-s2.0-85149752791",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85149752791",
       "abstract": {}
@@ -309,16 +335,6 @@
       "abstract": {}
     },
     {
-      "title": "Arduino Uno and Ultrasonic Sensor Based Social Distancing Model to Avoid Spread of COVID",
-      "source": "2022 10th International Conference on Reliability Infocom Technologies and Optimization Trends and Future Directions Icrito 2022",
-      "date": "2022-01-01",
-      "doi": "10.1109/ICRITO56286.2022.9964587",
-      "citations": 1,
-      "eid": "2-s2.0-85144594842",
-      "link": "https://api.elsevier.com/content/abstract/scopus_id/85144594842",
-      "abstract": {}
-    },
-    {
       "title": "Performance Evaluation of LiNbO3-based Negative Capacitance Field Effect Transistors (NCFETs)",
       "source": "Proceedings of 2022 IEEE International Conference of Electron Devices Society Kolkata Chapter Edkcon 2022",
       "date": "2022-01-01",
@@ -343,9 +359,19 @@
       "source": "2022 2nd International Conference on Advance Computing and Innovative Technologies in Engineering Icacite 2022",
       "date": "2022-01-01",
       "doi": "10.1109/ICACITE53722.2022.9823897",
-      "citations": 2,
+      "citations": 3,
       "eid": "2-s2.0-85135465917",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85135465917",
+      "abstract": {}
+    },
+    {
+      "title": "Arduino Uno and Ultrasonic Sensor Based Social Distancing Model to Avoid Spread of COVID",
+      "source": "2022 10th International Conference on Reliability Infocom Technologies and Optimization Trends and Future Directions Icrito 2022",
+      "date": "2022-01-01",
+      "doi": "10.1109/ICRITO56286.2022.9964587",
+      "citations": 1,
+      "eid": "2-s2.0-85144594842",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/85144594842",
       "abstract": {}
     },
     {
@@ -433,7 +459,7 @@
       "source": "Quantitative Infrared Thermography Journal",
       "date": "2018-07-03",
       "doi": "10.1080/17686733.2018.1426137",
-      "citations": 20,
+      "citations": 21,
       "eid": "2-s2.0-85041589385",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85041589385",
       "abstract": {}

@@ -15,7 +15,7 @@
       "source": "Array",
       "date": "2026-09-01",
       "doi": "10.1016/j.array.2026.100936",
-      "citations": 0,
+      "citations": 1,
       "eid": "2-s2.0-105042568422",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105042568422",
       "abstract": {}
@@ -31,7 +31,7 @@
       "abstract": {
         "text": "Timely identification of brain tumors helps improve treatment outcomes and reduces mortality. Accurate and non-invasive diagnostic tools for segmenting and classifying tumor regions in brain MRI scans are crucial for minimizing the need for surgical biopsies. This study builds a deep learning model for tumor segmentation and classification, aiming high accuracy and efficiency. A gaussian bilateral filter is used for noise reduction and to improve MRI image quality. Tumor segmentation is performed using an advanced U-Net model, the Dual Attention AtroDense U-Net (DA-AtroDense U-Net), which integrates dense connections, atrous convolution and attention mechanisms to preserve spatial detail and improve boundary localization. Texture-based radiomic features are subsequently extracted from the segmented tumor region using Kirsch Edge Detector (KED) and Gray-Level Co-occurrence Matrix (GLCM) and refined through feature selection to reduce redundancy using the Cat-and-Mouse Optimization (CMO) algorithm. Tumor classification employs an Auction-Optimized hybrid LSTM Network (AOHLN). Evaluated on BraTS 2019 and 2020 datasets, the developed model achieved a Dice Similarity Coefficient of 0.9907 and a Jaccard Index of 0.9816 for segmentation accuracy and an overall accuracy of 98.99% for classification, highlighting its potential as a dependable and non-invasive diagnostic solution.",
         "source": "crossref",
-        "fetched_at": "2026-09-20T08:23:49+00:00"
+        "fetched_at": "2026-11-29T11:40:08+00:00"
       }
     },
     {
@@ -45,6 +45,26 @@
       "abstract": {}
     },
     {
+      "title": "Comparative Performance Evaluation of Machine Learning Algorithms for Sensor Based Foot Pressure and Imprint Analysis for Sustainable Health Monitoring",
+      "source": "Conference Proceedings 2nd International Conference on Smart Systems for Electrical Electronics Communication and Computer Engineering Icsseecc 2026",
+      "date": "2026-01-01",
+      "doi": "10.1109/ICSSEECC69062.2026.11722021",
+      "citations": 0,
+      "eid": "2-s2.0-105056205712",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105056205712",
+      "abstract": {}
+    },
+    {
+      "title": "ResNet50V2-Driven Facial Geometry Analysis for Early Identification of Autistic Traits",
+      "source": "Information Systems Engineering and Management",
+      "date": "2026-01-01",
+      "doi": "10.1007/978-3-032-23547-3_4",
+      "citations": 0,
+      "eid": "2-s2.0-105055340797",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105055340797",
+      "abstract": {}
+    },
+    {
       "title": "Blockchain Associated Machine Learning Approach for Earlier Prognosis and Preclusion of Osteoporosis in Elderly",
       "source": "Healthcare 5 0 AI Driven Workspace in Sustainable Telehealth",
       "date": "2026-01-01",
@@ -52,6 +72,16 @@
       "citations": 0,
       "eid": "2-s2.0-105032051143",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105032051143",
+      "abstract": {}
+    },
+    {
+      "title": "Audio Signal Reconstruction Using Inverse Z-Transform for Intelligent User-Centric Communication Systems",
+      "source": "2026 International Conference on Natural Language Processing and Computer Vision Icnpcv 2026",
+      "date": "2026-01-01",
+      "doi": "10.1109/ICNPCV69434.2026.11708837",
+      "citations": 0,
+      "eid": "2-s2.0-105055068123",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105055068123",
       "abstract": {}
     },
     {
@@ -75,6 +105,16 @@
       "abstract": {}
     },
     {
+      "title": "Smart Urinal System for Early Kidney Stone Detection Through Urinalysis and MRI Analysis",
+      "source": "Lecture Notes in Networks and Systems",
+      "date": "2026-01-01",
+      "doi": "10.1007/978-3-032-27845-6_21",
+      "citations": 0,
+      "eid": "2-s2.0-105051905184",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105051905184",
+      "abstract": {}
+    },
+    {
       "title": "Deconvolution of Discrete-Time Signals Using Z Transform in Signal Processing Applications",
       "source": "2026 International Conference on Computing Theory and Wireless Communications Icctwc 2026",
       "date": "2026-01-01",
@@ -95,6 +135,16 @@
       "abstract": {}
     },
     {
+      "title": "Efficient Design of Digital Comb Filters Using Z-Transform for Real-Time Signal Processing",
+      "source": "2026 International Conference on Natural Language Processing and Computer Vision Icnpcv 2026",
+      "date": "2026-01-01",
+      "doi": "10.1109/ICNPCV69434.2026.11708804",
+      "citations": 0,
+      "eid": "2-s2.0-105055071641",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105055071641",
+      "abstract": {}
+    },
+    {
       "title": "Renal Calculi Detection and Multiclass Classification Using MobileNetV2 Model",
       "source": "2026 International Conference on Recent Advancement in Electrical Computer and Communication Technologies Iecct 2026",
       "date": "2026-01-01",
@@ -102,6 +152,16 @@
       "citations": 0,
       "eid": "2-s2.0-105042219391",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105042219391",
+      "abstract": {}
+    },
+    {
+      "title": "Comparison of FIR and IIR Filter Realizations using Z-Transform",
+      "source": "Proceedings of 7th International Conference on Smart Systems and Inventive Technology Icssit 2026",
+      "date": "2026-01-01",
+      "doi": "10.1109/ICSSIT69151.2026.11656487",
+      "citations": 0,
+      "eid": "2-s2.0-105049052752",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105049052752",
       "abstract": {}
     },
     {
@@ -129,7 +189,7 @@
       "source": "International Journal of Intelligent Systems and Applications",
       "date": "2025-02-01",
       "doi": "10.5815/IJISA.2025.01.05",
-      "citations": 2,
+      "citations": 3,
       "eid": "2-s2.0-105000954661",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105000954661",
       "abstract": {}
@@ -139,7 +199,7 @@
       "source": "Mathematical and Computational Applications",
       "date": "2025-02-01",
       "doi": "10.3390/mca30010001",
-      "citations": 5,
+      "citations": 6,
       "eid": "2-s2.0-85218911418",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85218911418",
       "abstract": {}
@@ -179,29 +239,9 @@
       "source": "Networked Sensing Systems",
       "date": "2025-01-01",
       "doi": "10.1002/9781394310890.ch12",
-      "citations": 4,
+      "citations": 5,
       "eid": "2-s2.0-85219124153",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85219124153",
-      "abstract": {}
-    },
-    {
-      "title": "Dehazing the Hazed images for buildings and underwater objects using KWM algorithm",
-      "source": "A Study on Next Generation Materials and Devicesv",
-      "date": "2025-01-01",
-      "doi": "10.1201/9781003675259-63",
-      "citations": 0,
-      "eid": "2-s2.0-105021760976",
-      "link": "https://api.elsevier.com/content/abstract/scopus_id/105021760976",
-      "abstract": {}
-    },
-    {
-      "title": "Unveiling the challenges in extracting cerebral tumour on MRI utilizing Glowworm Swarm Optimization based PCM Clustering",
-      "source": "A Study on Next Generation Materials and Devicesv",
-      "date": "2025-01-01",
-      "doi": "10.1201/9781003675259-27",
-      "citations": 2,
-      "eid": "2-s2.0-105021792732",
-      "link": "https://api.elsevier.com/content/abstract/scopus_id/105021792732",
       "abstract": {}
     },
     {
@@ -209,7 +249,7 @@
       "source": "A Study on Next Generation Materials and Devicesv",
       "date": "2025-01-01",
       "doi": "10.1201/9781003675259-13",
-      "citations": 2,
+      "citations": 3,
       "eid": "2-s2.0-105021727001",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105021727001",
       "abstract": {}
@@ -219,7 +259,7 @@
       "source": "A Study on Next Generation Materials and Devicesv",
       "date": "2025-01-01",
       "doi": "10.1201/9781003675259-69",
-      "citations": 0,
+      "citations": 1,
       "eid": "2-s2.0-105021753127",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105021753127",
       "abstract": {}
@@ -229,7 +269,7 @@
       "source": "IETE Journal of Research",
       "date": "2025-01-01",
       "doi": "10.1080/03772063.2025.2451721",
-      "citations": 6,
+      "citations": 8,
       "eid": "2-s2.0-85216238685",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85216238685",
       "abstract": {}
@@ -245,16 +285,6 @@
       "abstract": {}
     },
     {
-      "title": "Multiscale information fusion to segment white blood cells for early stage detection of acute lymphoblastic leukemia",
-      "source": "A Study on Next Generation Materials and Devicesv",
-      "date": "2025-01-01",
-      "doi": "10.1201/9781003675259-21",
-      "citations": 1,
-      "eid": "2-s2.0-105021787508",
-      "link": "https://api.elsevier.com/content/abstract/scopus_id/105021787508",
-      "abstract": {}
-    },
-    {
       "title": "Deep Learning Approaches for Diabetic Foot Ulcer Diagnosis and Classification Across Various Imaging Modalities",
       "source": "Proceedings of International Conference on Sustainable Communication Networks and Application Icscn 2025",
       "date": "2025-01-01",
@@ -262,6 +292,16 @@
       "citations": 0,
       "eid": "2-s2.0-105032721457",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105032721457",
+      "abstract": {}
+    },
+    {
+      "title": "Multiscale information fusion to segment white blood cells for early stage detection of acute lymphoblastic leukemia",
+      "source": "A Study on Next Generation Materials and Devicesv",
+      "date": "2025-01-01",
+      "doi": "10.1201/9781003675259-21",
+      "citations": 1,
+      "eid": "2-s2.0-105021787508",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105021787508",
       "abstract": {}
     },
     {
@@ -315,6 +355,26 @@
       "abstract": {}
     },
     {
+      "title": "Recent Advancements in Automated Detection and Grade Classification of Ankle Osteoarthritis on Clinical Images",
+      "source": "2025 3rd International Conference on Sustainable Computing and Smart Systems Icscss 2025",
+      "date": "2025-01-01",
+      "doi": "10.1109/ICSCSS64956.2025.11500659",
+      "citations": 0,
+      "eid": "2-s2.0-105041158368",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105041158368",
+      "abstract": {}
+    },
+    {
+      "title": "Transfer Learning with DenseNet for Accurate Breast Histopathology Images Classification",
+      "source": "Proceedings of the 9th International Conference on Electronics Communication and Aerospace Technology Iceca 2025",
+      "date": "2025-01-01",
+      "doi": "10.1109/ICECA66444.2025.11382649",
+      "citations": 0,
+      "eid": "2-s2.0-105034887817",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105034887817",
+      "abstract": {}
+    },
+    {
       "title": "Enhancement of Anterior Cruciate Ligament Tear Diagnosis using Optimized Hyperparameters in Deep Learning Models",
       "source": "2025 Multimedia University Engineering Conference Mecon 2025",
       "date": "2025-01-01",
@@ -329,7 +389,7 @@
       "source": "A Study on Next Generation Materials and Devicesv",
       "date": "2025-01-01",
       "doi": "10.1201/9781003675259-77",
-      "citations": 2,
+      "citations": 3,
       "eid": "2-s2.0-105021770928",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105021770928",
       "abstract": {}
@@ -425,16 +485,6 @@
       "abstract": {}
     },
     {
-      "title": "Review on Automated Brain Tumor Segmentation using Advanced Deep Learning Techniques: Enhancing Precision and Clinical Applicability",
-      "source": "3rd International Conference on Automation Computing and Renewable Systems Icacrs 2024 Proceedings",
-      "date": "2024-01-01",
-      "doi": "10.1109/ICACRS62842.2024.10841753",
-      "citations": 1,
-      "eid": "2-s2.0-85217422897",
-      "link": "https://api.elsevier.com/content/abstract/scopus_id/85217422897",
-      "abstract": {}
-    },
-    {
       "title": "Automated Brain Abnormality Segmentation using Modified JAYA algorithm based Fuzzy C-Means Clustering",
       "source": "2024 1st International Conference on Software Systems and Information Technology Ssitcon 2024",
       "date": "2024-01-01",
@@ -442,6 +492,16 @@
       "citations": 3,
       "eid": "2-s2.0-85215669109",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85215669109",
+      "abstract": {}
+    },
+    {
+      "title": "Review on Automated Brain Tumor Segmentation using Advanced Deep Learning Techniques: Enhancing Precision and Clinical Applicability",
+      "source": "3rd International Conference on Automation Computing and Renewable Systems Icacrs 2024 Proceedings",
+      "date": "2024-01-01",
+      "doi": "10.1109/ICACRS62842.2024.10841753",
+      "citations": 2,
+      "eid": "2-s2.0-85217422897",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/85217422897",
       "abstract": {}
     },
     {
@@ -509,7 +569,7 @@
       "source": "8th IEEE International Conference on Distributed Computing VLSI Electrical Circuits and Robotics Discover 2024 Proceedings",
       "date": "2024-01-01",
       "doi": "10.1109/DISCOVER62353.2024.10750715",
-      "citations": 3,
+      "citations": 4,
       "eid": "2-s2.0-85211919988",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85211919988",
       "abstract": {}
@@ -519,7 +579,7 @@
       "source": "Proceedings of the 2024 International Conference on Advancement in Renewable Energy and Intelligent Systems Areis 2024",
       "date": "2024-01-01",
       "doi": "10.1109/AREIS62559.2024.10893618",
-      "citations": 2,
+      "citations": 3,
       "eid": "2-s2.0-105000018304",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105000018304",
       "abstract": {}
@@ -549,7 +609,7 @@
       "source": "8th International Conference on Electronics Communication and Aerospace Technology Iceca 2024 Proceedings",
       "date": "2024-01-01",
       "doi": "10.1109/ICECA63461.2024.10800828",
-      "citations": 1,
+      "citations": 2,
       "eid": "2-s2.0-85216240086",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85216240086",
       "abstract": {}
@@ -559,7 +619,7 @@
       "source": "5th International Conference on Sustainable Communication Networks and Application Icscna 2024 Proceedings",
       "date": "2024-01-01",
       "doi": "10.1109/ICSCNA63714.2024.10864195",
-      "citations": 2,
+      "citations": 3,
       "eid": "2-s2.0-85219596455",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85219596455",
       "abstract": {}
@@ -775,16 +835,6 @@
       "abstract": {}
     },
     {
-      "title": "AU Coated ZnO Nano Particles as Exogenous Contrast Agent for Cancer Detection",
-      "source": "2nd International Conference on Automation Computing and Renewable Systems Icacrs 2023 Proceedings",
-      "date": "2023-01-01",
-      "doi": "10.1109/ICACRS58579.2023.10404343",
-      "citations": 1,
-      "eid": "2-s2.0-85185378659",
-      "link": "https://api.elsevier.com/content/abstract/scopus_id/85185378659",
-      "abstract": {}
-    },
-    {
       "title": "Improving the Soil Fertility Based on Soil Texture and Climate Change",
       "source": "2023 International Conference on Next Generation Electronics Nelex 2023",
       "date": "2023-01-01",
@@ -792,6 +842,16 @@
       "citations": 4,
       "eid": "2-s2.0-85186520663",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85186520663",
+      "abstract": {}
+    },
+    {
+      "title": "AU Coated ZnO Nano Particles as Exogenous Contrast Agent for Cancer Detection",
+      "source": "2nd International Conference on Automation Computing and Renewable Systems Icacrs 2023 Proceedings",
+      "date": "2023-01-01",
+      "doi": "10.1109/ICACRS58579.2023.10404343",
+      "citations": 1,
+      "eid": "2-s2.0-85185378659",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/85185378659",
       "abstract": {}
     },
     {
@@ -859,7 +919,7 @@
       "source": "7th International Conference on Trends in Electronics and Informatics Icoei 2023 Proceedings",
       "date": "2023-01-01",
       "doi": "10.1109/ICOEI56765.2023.10125795",
-      "citations": 6,
+      "citations": 7,
       "eid": "2-s2.0-85161139376",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85161139376",
       "abstract": {}
@@ -989,7 +1049,7 @@
       "source": "Biomedical Signal Processing and Control",
       "date": "2022-08-01",
       "doi": "10.1016/j.bspc.2022.103786",
-      "citations": 14,
+      "citations": 15,
       "eid": "2-s2.0-85129644197",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85129644197",
       "abstract": {}
@@ -1009,7 +1069,7 @@
       "source": "Proceedings International Conference on Augmented Intelligence and Sustainable Systems Icaiss 2022",
       "date": "2022-01-01",
       "doi": "10.1109/ICAISS55157.2022.10011061",
-      "citations": 8,
+      "citations": 9,
       "eid": "2-s2.0-85147540100",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85147540100",
       "abstract": {}

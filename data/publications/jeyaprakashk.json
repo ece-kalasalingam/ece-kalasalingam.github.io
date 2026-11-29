@@ -3,7 +3,7 @@
     {
       "title": "3D printing technology for food garnishing: Design and implementation",
       "source": "Aip Conference Proceedings",
-      "date": "2026-06-10",
+      "date": "2026-01-01",
       "doi": "10.1063/5.0340415",
       "citations": 0,
       "eid": "2-s2.0-105042342706",
@@ -35,7 +35,7 @@
       "source": "Ingenierie Des Systemes D Information",
       "date": "2025-02-01",
       "doi": "10.18280/isi.300207",
-      "citations": 1,
+      "citations": 2,
       "eid": "2-s2.0-86000323671",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/86000323671",
       "abstract": {}
@@ -75,7 +75,7 @@
       "source": "10th International Conference on Advanced Computing and Communication Systems Icaccs 2024",
       "date": "2024-01-01",
       "doi": "10.1109/ICACCS60874.2024.10717292",
-      "citations": 2,
+      "citations": 3,
       "eid": "2-s2.0-85208605339",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85208605339",
       "abstract": {}
@@ -95,7 +95,7 @@
       "source": "8th International Conference on Electronics Communication and Aerospace Technology Iceca 2024 Proceedings",
       "date": "2024-01-01",
       "doi": "10.1109/ICECA63461.2024.10801021",
-      "citations": 4,
+      "citations": 5,
       "eid": "2-s2.0-85216185712",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85216185712",
       "abstract": {}
@@ -205,7 +205,7 @@
       "source": "Wireless Personal Communications",
       "date": "2021-06-01",
       "doi": "10.1007/s11277-021-08166-z",
-      "citations": 14,
+      "citations": 16,
       "eid": "2-s2.0-85100922531",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85100922531",
       "abstract": {}
@@ -221,6 +221,16 @@
       "abstract": {}
     },
     {
+      "title": "GPU Implementation of Thermal Aware 3D IC Floorplanning",
+      "source": "International Journal of Computer Information Systems and Industrial Management Applications",
+      "date": "2021-01-01",
+      "doi": "",
+      "citations": 4,
+      "eid": "2-s2.0-85111261682",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/85111261682",
+      "abstract": {}
+    },
+    {
       "title": "Detection and Identification of Things for Blind People Using Raspberry PI",
       "source": "Proceedings of the 2021 4th International Conference on Computing and Communications Technologies Iccct 2021",
       "date": "2021-01-01",
@@ -228,16 +238,6 @@
       "citations": 6,
       "eid": "2-s2.0-85126801495",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85126801495",
-      "abstract": {}
-    },
-    {
-      "title": "GPU Implementation of Thermal Aware 3D IC Floorplanning",
-      "source": "International Journal of Computer Information Systems and Industrial Management Applications",
-      "date": "2021-01-01",
-      "doi": "",
-      "citations": 3,
-      "eid": "2-s2.0-85111261682",
-      "link": "https://api.elsevier.com/content/abstract/scopus_id/85111261682",
       "abstract": {}
     },
     {
@@ -255,7 +255,7 @@
       "source": "Analog Integrated Circuits and Signal Processing",
       "date": "2020-04-01",
       "doi": "10.1007/s10470-019-01513-y",
-      "citations": 14,
+      "citations": 15,
       "eid": "2-s2.0-85074576105",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85074576105",
       "abstract": {}

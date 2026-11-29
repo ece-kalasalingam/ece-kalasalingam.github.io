@@ -5,7 +5,7 @@
       "source": "Lecture Notes in Networks and Systems",
       "date": "2026-01-01",
       "doi": "10.1007/978-3-032-19690-3_27",
-      "citations": 0,
+      "citations": 1,
       "eid": "2-s2.0-105039268496",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105039268496",
       "abstract": {}
@@ -18,6 +18,36 @@
       "citations": 0,
       "eid": "2-s2.0-105037430828",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105037430828",
+      "abstract": {}
+    },
+    {
+      "title": "A Hybrid Deep Learning Framework for SoC and SoH Estimation in Lithium-Ion Batteries with Capuchin Optimization Model",
+      "source": "International Conference on Computing Intelligence and Applications Ciacon 2026",
+      "date": "2026-01-01",
+      "doi": "10.1109/CIACON70148.2026.11688537",
+      "citations": 0,
+      "eid": "2-s2.0-105053270203",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105053270203",
+      "abstract": {}
+    },
+    {
+      "title": "A Low-Cost Smart Monitoring Solution for Real-Time Tracking of Camel's",
+      "source": "2026 International Conference on Innovations in Engineering and Technology Iciet 2026",
+      "date": "2026-01-01",
+      "doi": "10.1109/ICIET70550.2026.11712850",
+      "citations": 0,
+      "eid": "2-s2.0-105054142625",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105054142625",
+      "abstract": {}
+    },
+    {
+      "title": "NitPhoKal Agro Sense Nexus Prime: A system to aid agriculture through AI, Embedded and IoT technologies",
+      "source": "2026 2nd International Conference on Innovations in Mechanical Robotics Computing and Biomedical Engineering Icimrbe 2026",
+      "date": "2026-01-01",
+      "doi": "10.1109/ICIMRBE70745.2026.11710043",
+      "citations": 0,
+      "eid": "2-s2.0-105054248701",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105054248701",
       "abstract": {}
     },
     {
@@ -125,7 +155,7 @@
       "source": "3rd International Conference on Automation Computing and Renewable Systems Icacrs 2024 Proceedings",
       "date": "2024-01-01",
       "doi": "10.1109/ICACRS62842.2024.10841725",
-      "citations": 22,
+      "citations": 23,
       "eid": "2-s2.0-85217422158",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85217422158",
       "abstract": {}
@@ -185,7 +215,7 @@
       "source": "Aip Conference Proceedings",
       "date": "2023-12-11",
       "doi": "10.1063/5.0168879",
-      "citations": 1,
+      "citations": 2,
       "eid": "2-s2.0-85180304192",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85180304192",
       "abstract": {}
@@ -205,7 +235,7 @@
       "source": "2nd International Conference on Automation Computing and Renewable Systems Icacrs 2023 Proceedings",
       "date": "2023-01-01",
       "doi": "10.1109/ICACRS58579.2023.10405336",
-      "citations": 1,
+      "citations": 3,
       "eid": "2-s2.0-85185371725",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85185371725",
       "abstract": {}
@@ -215,19 +245,9 @@
       "source": "Vitecon 2023 2nd IEEE International Conference on Vision Towards Emerging Trends in Communication and Networking Technologies Proceedings",
       "date": "2023-01-01",
       "doi": "10.1109/ViTECoN58111.2023.10157329",
-      "citations": 8,
+      "citations": 9,
       "eid": "2-s2.0-85165542597",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85165542597",
-      "abstract": {}
-    },
-    {
-      "title": "Performance Analysis of Single and Multi Pumps usage in Water Distribution System using Two Timer Relay and Differential Pressure Switch",
-      "source": "2023 1st International Conference on Advances in Electrical Electronics and Computational Intelligence Icaeeci 2023",
-      "date": "2023-01-01",
-      "doi": "10.1109/ICAEECI58247.2023.10370964",
-      "citations": 1,
-      "eid": "2-s2.0-85183562986",
-      "link": "https://api.elsevier.com/content/abstract/scopus_id/85183562986",
       "abstract": {}
     },
     {
@@ -265,7 +285,7 @@
       "source": "Proceedings of the 8th International Conference on Communication and Electronics Systems Icces 2023",
       "date": "2023-01-01",
       "doi": "10.1109/ICCES57224.2023.10192809",
-      "citations": 5,
+      "citations": 6,
       "eid": "2-s2.0-85168162289",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85168162289",
       "abstract": {}
@@ -278,6 +298,16 @@
       "citations": 1,
       "eid": "2-s2.0-85187781966",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85187781966",
+      "abstract": {}
+    },
+    {
+      "title": "Performance Analysis of Single and Multi Pumps usage in Water Distribution System using Two Timer Relay and Differential Pressure Switch",
+      "source": "2023 1st International Conference on Advances in Electrical Electronics and Computational Intelligence Icaeeci 2023",
+      "date": "2023-01-01",
+      "doi": "10.1109/ICAEECI58247.2023.10370964",
+      "citations": 1,
+      "eid": "2-s2.0-85183562986",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/85183562986",
       "abstract": {}
     },
     {
@@ -355,7 +385,7 @@
       "source": "2022 International Conference on Computer Communication and Informatics Iccci 2022",
       "date": "2022-01-01",
       "doi": "10.1109/ICCCI54379.2022.9740847",
-      "citations": 26,
+      "citations": 27,
       "eid": "2-s2.0-85128729872",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85128729872",
       "abstract": {}
@@ -395,7 +425,7 @@
       "source": "Proceedings of the 2nd International Conference on Electronics and Sustainable Communication Systems Icesc 2021",
       "date": "2021-08-04",
       "doi": "10.1109/ICESC51422.2021.9532720",
-      "citations": 5,
+      "citations": 6,
       "eid": "2-s2.0-85116601755",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85116601755",
       "abstract": {}
@@ -595,7 +625,7 @@
       "source": "2016 International Conference on Control Instrumentation Communication and Computational Technologies Iccicct 2016",
       "date": "2017-07-21",
       "doi": "10.1109/ICCICCT.2016.7987919",
-      "citations": 9,
+      "citations": 10,
       "eid": "2-s2.0-85028657951",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85028657951",
       "abstract": {}
@@ -635,7 +665,7 @@
       "source": "1st International Conference on Emerging Trends in Engineering Technology and Science Icetets 2016 Proceedings",
       "date": "2016-10-19",
       "doi": "10.1109/ICETETS.2016.7603060",
-      "citations": 17,
+      "citations": 18,
       "eid": "2-s2.0-84997503375",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/84997503375",
       "abstract": {}
@@ -655,7 +685,7 @@
       "source": "2015 International Conference on Computer Communication and Informatics Iccci 2015",
       "date": "2015-08-21",
       "doi": "10.1109/ICCCI.2015.7218137",
-      "citations": 44,
+      "citations": 45,
       "eid": "2-s2.0-84953775522",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/84953775522",
       "abstract": {}

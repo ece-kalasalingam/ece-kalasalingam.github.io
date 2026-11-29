@@ -11,7 +11,7 @@
       "abstract": {
         "text": "Robust medical image reconstruction is a critical requirement for accurate diagnosis and clinical decision-making, particularly when images are affected by degradation, noise, or low resolution. Conventional encoder–decoder-based reconstruction methods compress input images into low-dimensional representations and subsequently decode them into high-resolution outputs; however, such approaches often suffer from artifacts and loss of fine anatomical details under severe degradation. To address these limitations, this work proposes a robust medical image reconstruction framework using a self-evolving encoder–decoder and adaptive convolutional power scaling. The proposed super-resolution model incorporates a dynamic encoder and decoder that adaptively evolve during training to capture color contrast, structural similarity, and high-frequency details from medical images. An MLP enhanced with an adaptive power flex layer is embedded within the reconstruction pipeline, enabling learnable power-based feature scaling through weight-wise modulation and initialization. This mechanism improves feature discrimination and stabilizes the reconstruction of subtle anatomical structures. The DRIVE and CHASE_DB1 retinal image datasets are employed for experimental validation, with appropriate preprocessing applied before training and testing. The selected images are processed through the proposed super-resolution model, and performance is quantitatively evaluated using PSNR, SSIM, sensitivity, and specificity metrics. Experimental results demonstrate that the proposed method achieves significant improvements in reconstruction quality and robustness compared to existing approaches, yielding enhanced perceptual quality and structural fidelity in reconstructed medical images. These findings indicate that the proposed self-evolving encoder–decoder with adaptive convolutional power scaling is well-suited for reliable medical image reconstruction applications.",
         "source": "crossref",
-        "fetched_at": "2026-09-20T08:23:54+00:00"
+        "fetched_at": "2026-11-29T11:40:12+00:00"
       }
     },
     {
@@ -19,7 +19,7 @@
       "source": "2026 2nd International Conference on Intelligent Systems for Communication Iot and Security Iciscois 2026",
       "date": "2026-01-01",
       "doi": "10.1109/ICISCoIS62701.2026.11447648",
-      "citations": 0,
+      "citations": 1,
       "eid": "2-s2.0-105037452956",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/105037452956",
       "abstract": {}
@@ -119,7 +119,7 @@
       "source": "Aip Conference Proceedings",
       "date": "2024-01-22",
       "doi": "10.1063/5.0117651",
-      "citations": 2,
+      "citations": 4,
       "eid": "2-s2.0-85184331425",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85184331425",
       "abstract": {}
@@ -129,7 +129,7 @@
       "source": "2024 2nd International Conference on Computer Communication and Control Ic4 2024",
       "date": "2024-01-01",
       "doi": "10.1109/IC457434.2024.10486620",
-      "citations": 35,
+      "citations": 36,
       "eid": "2-s2.0-85190509270",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85190509270",
       "abstract": {}
@@ -159,7 +159,7 @@
       "source": "International Journal of Advanced Intelligence Paradigms",
       "date": "2024-01-01",
       "doi": "10.1504/IJAIP.2024.136789",
-      "citations": 2,
+      "citations": 3,
       "eid": "2-s2.0-85186221228",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85186221228",
       "abstract": {}
@@ -199,7 +199,7 @@
       "source": "2023 3rd International Conference on Advancement in Electronics and Communication Engineering Aece 2023",
       "date": "2023-01-01",
       "doi": "10.1109/AECE59614.2023.10428222",
-      "citations": 2,
+      "citations": 3,
       "eid": "2-s2.0-85186507844",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85186507844",
       "abstract": {}
@@ -239,7 +239,7 @@
       "source": "6th International Conference on I Smac Iot in Social Mobile Analytics and Cloud I Smac 2022 Proceedings",
       "date": "2022-01-01",
       "doi": "10.1109/I-SMAC55078.2022.9986501",
-      "citations": 4,
+      "citations": 5,
       "eid": "2-s2.0-85146439939",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85146439939",
       "abstract": {}
@@ -309,7 +309,7 @@
       "source": "Education Sciences",
       "date": "2020-12-01",
       "doi": "10.3390/educsci10120376",
-      "citations": 29,
+      "citations": 31,
       "eid": "2-s2.0-85097568312",
       "link": "https://api.elsevier.com/content/abstract/scopus_id/85097568312",
       "abstract": {}

@@ -1,0 +1,137 @@
+.capstone-hero {
+  min-height: 330px;
+  background:
+    linear-gradient(105deg, rgba(0, 45, 114, 0.94), rgba(0, 114, 206, 0.72)),
+    url("../images/academics.jpg") center/cover;
+}
+
+.capstone-eyebrow {
+  margin-bottom: 12px;
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.capstone-section-heading {
+  max-width: 760px;
+  margin-bottom: 38px;
+}
+
+.capstone-section-heading .section-title {
+  margin-bottom: 14px;
+}
+
+.capstone-section-heading > p:last-child {
+  color: var(--text);
+  font-size: 17px;
+}
+
+.semester-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.semester-card {
+  position: relative;
+  display: flex;
+  min-height: 340px;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.semester-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 45, 114, 0.14);
+}
+
+.semester-card-accent {
+  width: 8px;
+  flex: 0 0 8px;
+  background: linear-gradient(var(--light-blue), var(--blue));
+}
+
+.semester-card-content {
+  display: flex;
+  flex-direction: column;
+  padding: 38px 34px;
+}
+
+.semester-label {
+  margin-bottom: 10px;
+  color: var(--light-blue);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.semester-card h2 {
+  margin-bottom: 18px;
+  color: var(--blue);
+  font-size: 30px;
+}
+
+.semester-card-content > p:not(.semester-label) {
+  margin-bottom: 30px;
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.semester-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.semester-actions .btn {
+  margin-right: 0;
+}
+
+.semester-actions .capstone-secondary {
+  color: var(--blue);
+  border: 2px solid var(--blue);
+  background: var(--white);
+  padding: 11px 22px;
+}
+
+.semester-actions .capstone-secondary:hover {
+  background: var(--gray);
+}
+
+@media (max-width: 900px) {
+  .semester-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .capstone-hero {
+    min-height: 300px;
+    padding: 48px 4%;
+  }
+
+  .semester-card-content {
+    padding: 30px 24px;
+  }
+
+  .semester-card h2 {
+    font-size: 25px;
+  }
+
+  .semester-actions,
+  .semester-actions .btn {
+    width: 100%;
+  }
+
+  .semester-actions .btn {
+    text-align: center;
+  }
+}

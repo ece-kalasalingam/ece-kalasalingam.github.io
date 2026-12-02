@@ -1,6 +1,6 @@
 {
-  "cursor": 16,
-  "last_run_at": "2026-12-01T02:20:57+00:00",
+  "cursor": 12,
+  "last_run_at": "2026-12-02T02:21:15+00:00",
   "last_mode": "incremental",
   "batch_size": 20,
   "incremental_years": 2,
@@ -32,7 +32,7 @@
   ],
   "faculty_status": {
     "charles-pravin": {
-      "last_synced_at": "2026-12-01T02:20:40+00:00",
+      "last_synced_at": "2026-12-02T02:20:53+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
@@ -44,19 +44,19 @@
       "message": "success"
     },
     "p-sivakumar": {
-      "last_synced_at": "2026-12-01T02:20:41+00:00",
+      "last_synced_at": "2026-12-02T02:20:54+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "m-pallikonda-rajasekaran": {
-      "last_synced_at": "2026-12-01T02:20:42+00:00",
+      "last_synced_at": "2026-12-02T02:20:56+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "m-kalpana": {
-      "last_synced_at": "2026-12-01T02:20:43+00:00",
+      "last_synced_at": "2026-12-02T02:20:58+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
@@ -68,7 +68,7 @@
       "message": "Missing scopus_id"
     },
     "v-muneeswaran": {
-      "last_synced_at": "2026-12-01T02:20:50+00:00",
+      "last_synced_at": "2026-12-02T02:21:09+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
@@ -86,61 +86,61 @@
       "message": "success"
     },
     "j-bennilo-fernandes": {
-      "last_synced_at": "2026-11-30T02:18:04+00:00",
+      "last_synced_at": "2026-12-02T02:20:45+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "v-sathya-narayanan": {
-      "last_synced_at": "2026-12-01T02:20:36+00:00",
+      "last_synced_at": "2026-12-02T02:20:47+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "sheeba-jeya-sophia": {
-      "last_synced_at": "2026-12-01T02:20:39+00:00",
+      "last_synced_at": "2026-12-02T02:20:50+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "loyola-jasmine-j": {
-      "last_synced_at": "2026-12-01T02:20:39+00:00",
+      "last_synced_at": "2026-12-02T02:20:52+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "SKDargar": {
-      "last_synced_at": "2026-12-01T02:20:47+00:00",
+      "last_synced_at": "2026-12-02T02:21:03+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "Diwakaran": {
-      "last_synced_at": "2026-12-01T02:20:47+00:00",
+      "last_synced_at": "2026-12-02T02:21:04+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "Josephine-Selle-J": {
-      "last_synced_at": "2026-12-01T02:20:49+00:00",
+      "last_synced_at": "2026-12-02T02:21:07+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "Jenyfal": {
-      "last_synced_at": "2026-11-30T02:17:56+00:00",
+      "last_synced_at": "2026-12-02T02:20:37+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "Abha": {
-      "last_synced_at": "2026-12-01T02:20:38+00:00",
+      "last_synced_at": "2026-12-02T02:20:49+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "aarthi-vpmb": {
-      "last_synced_at": "2026-12-01T02:20:52+00:00",
+      "last_synced_at": "2026-12-02T02:21:12+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
@@ -152,31 +152,31 @@
       "message": "success"
     },
     "RKM": {
-      "last_synced_at": "2026-11-30T02:18:02+00:00",
+      "last_synced_at": "2026-12-02T02:20:43+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "Buvi": {
-      "last_synced_at": "2026-11-30T02:17:57+00:00",
+      "last_synced_at": "2026-12-02T02:20:39+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "Pandiaraj-K": {
-      "last_synced_at": "2026-12-01T02:20:53+00:00",
+      "last_synced_at": "2026-12-02T02:21:15+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "DGPECE": {
-      "last_synced_at": "2026-12-01T02:20:51+00:00",
+      "last_synced_at": "2026-12-02T02:21:10+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"
     },
     "BPLECE": {
-      "last_synced_at": "2026-12-01T02:20:45+00:00",
+      "last_synced_at": "2026-12-02T02:21:00+00:00",
       "last_mode": "incremental",
       "status": "success",
       "message": "success"

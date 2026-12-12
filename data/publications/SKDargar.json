@@ -1,6 +1,20 @@
 {
   "publications": [
     {
+      "title": "Ferroelectric back-gate programming of single- and dual-active-layer a-IGZO TFTs: architecture-independent coupling and an underlap-limited program range",
+      "source": "Semiconductor Science and Technology",
+      "date": "2026-12-01",
+      "doi": "10.1088/1361-6641/aec782",
+      "citations": 0,
+      "eid": "2-s2.0-105059357329",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105059357329",
+      "abstract": {
+        "text": "Abstract Nonvolatile threshold-voltage programming of amorphous indium–gallium–zinc oxide (a-IGZO) thin-film transistors (TFTs) through a ferroelectric gate has been demonstrated for display compensation, but how channel architecture and device layout limit the achievable shift has not been analysed. We report two-dimensional technology computer-aided design simulations of single-active-layer (SAL) and dual-active-layer (DAL; 3 nm indium tin oxide under 27 nm a-IGZO) bottom-gate TFTs calibrated against published measurements (all six calibration metrics within 23%, four within 10%), with a TiN/Hf 0.5 Zr 0.5 O 2 /Al 2 O 3 programming stack on the back channel and the programmed polarization represented as an interface sheet charge Q . At threshold the two architectures respond almost identically, − 0.715 and − 0.706 V per 10 12 cm –2 , because the indium tin oxide layer is depleted at threshold. Negative charge acts linearly up to 10 13 cm –2 . Positive charge saturates near 4 × 10 12 cm –2 : at + 10 13 cm –2 the programmed segment holds at least 375 (SAL) and 622 (DAL) times the electron sheet density it holds at Q = 0 , and the 20 μ m ungated underlaps set the threshold instead. The memory window at | Q | = 10 13 cm –2 is 9.62 V (SAL) and 9.26 V (DAL). A back-interface trap density of 10 13 cm –2 eV –1 reduces it by 17%–18%, entirely through a shift of the negatively programmed state, and heating to 360 K reduces it by less than 3%.",
+        "source": "crossref",
+        "fetched_at": "2026-12-12T02:17:34+00:00"
+      }
+    },
+    {
       "title": "Thermally Engineered Ag Nanostructures on Flexible PVA Films for SERS Applications",
       "source": "Plasmonics",
       "date": "2026-10-01",

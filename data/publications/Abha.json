@@ -1,6 +1,20 @@
 {
   "publications": [
     {
+      "title": "Ferroelectric back-gate programming of single- and dual-active-layer a-IGZO TFTs: architecture-independent coupling and an underlap-limited program range",
+      "source": "Semiconductor Science and Technology",
+      "date": "2026-12-01",
+      "doi": "10.1088/1361-6641/aec782",
+      "citations": 0,
+      "eid": "2-s2.0-105059357329",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105059357329",
+      "abstract": {
+        "text": "Abstract Nonvolatile threshold-voltage programming of amorphous indium–gallium–zinc oxide (a-IGZO) thin-film transistors (TFTs) through a ferroelectric gate has been demonstrated for display compensation, but how channel architecture and device layout limit the achievable shift has not been analysed. We report two-dimensional technology computer-aided design simulations of single-active-layer (SAL) and dual-active-layer (DAL; 3 nm indium tin oxide under 27 nm a-IGZO) bottom-gate TFTs calibrated against published measurements (all six calibration metrics within 23%, four within 10%), with a TiN/Hf 0.5 Zr 0.5 O 2 /Al 2 O 3 programming stack on the back channel and the programmed polarization represented as an interface sheet charge Q . At threshold the two architectures respond almost identically, − 0.715 and − 0.706 V per 10 12 cm –2 , because the indium tin oxide layer is depleted at threshold. Negative charge acts linearly up to 10 13 cm –2 . Positive charge saturates near 4 × 10 12 cm –2 : at + 10 13 cm –2 the programmed segment holds at least 375 (SAL) and 622 (DAL) times the electron sheet density it holds at Q = 0 , and the 20 μ m ungated underlaps set the threshold instead. The memory window at | Q | = 10 13 cm –2 is 9.62 V (SAL) and 9.26 V (DAL). A back-interface trap density of 10 13 cm –2 eV –1 reduces it by 17%–18%, entirely through a shift of the negatively programmed state, and heating to 360 K reduces it by less than 3%.",
+        "source": "crossref",
+        "fetched_at": "2026-12-12T02:17:23+00:00"
+      }
+    },
+    {
       "title": "Comparative Analysis of the Diagnostic Potential of Unimodal and Multimodal Physiological Signals for Stress Classification",
       "source": "Journal of Pediatric Neurosciences",
       "date": "2026-04-01",
@@ -11,7 +25,7 @@
       "abstract": {
         "text": "A bstract Physiological signal-driven stress detection has recently been recognized as a promising paradigm for the objective evaluation of acute and chronic stress conditions, with potential applications in clinical practice, wearable biotechnology, and precision medicine. However, the advances reported in these existing studies have been based on heterogeneous datasets, non-uniform validation protocols, and overly optimistic accuracy claims, which limit generalizability in real-world scenarios. This review offers a structured and critical appraisal of unimodal and multimodal stress classification architectures using electrocardiogram, photoplethysmogram, electromyogram, and electroencephalogram physiological signals. The review provides cross-modality studies designed to assess the ability of the systems to detect stress types, robustness to noise, computational feasibility, and deployment suitability. The review also discusses key methodological issues, such as dataset bias, population homogeneity, and the absence of standardized benchmarking. The review further outlines future research directions that focus on subject-independent validation, longitudinal and cross-cultural datasets, explainable and personalized modeling, and federated learning frameworks. So, this review collectively results in the establishment of practical guidance for building robust, interpretable, and clinically translatable methods for detecting stress.",
         "source": "crossref",
-        "fetched_at": "2026-12-10T02:20:17+00:00"
+        "fetched_at": "2026-12-12T02:17:23+00:00"
       }
     },
     {
@@ -25,7 +39,7 @@
       "abstract": {
         "text": "Wearable stress recognition remains challenging because conventional approaches often rely on static physiological representations and have limited capability to capture evolving physiological responses, temporal dependencies, subject variations, and unreliable multimodal observations. To address these limitations, this study proposes a Physiological Cognitive Evolution Learning (PCEL) framework for adaptive wearable stress recognition. The framework integrates multimodal physiological representation learning, dynamic physiological state modeling, progressive knowledge evolution, reliability-guided representation refinement, continuous stress representation optimization, and explainable decision generation. These mechanisms support the extraction and refinement of informative physiological patterns while reducing the influence of unreliable sensor observations. The proposed framework is evaluated using the Wearable Stress and Affect Detection (WESAD) and Stress at Work for Well-being Knowledge Work (SWELL-KW) datasets through five-fold cross-validation, cross-dataset validation, comparative analysis, statistical testing, ablation studies, and SHapley Additive exPlanations-based explainability. PCEL achieves classification accuracies of 93.51% on WESAD and 95.79% on SWELL-KW, with corresponding area under the curve values of 0.9502 and 0.9683, respectively. Cross-dataset evaluation further achieves accuracies of 92.38% and 91.84% in the two transfer directions without additional fine-tuning. Statistical analysis and ablation results support the effectiveness of the proposed framework and its individual components. Overall, PCEL offers an adaptive and interpretable approach to physiological stress recognition, with potential applications in personalized healthcare and wearable monitoring.",
         "source": "crossref",
-        "fetched_at": "2026-12-10T02:20:17+00:00"
+        "fetched_at": "2026-12-12T02:17:23+00:00"
       }
     },
     {

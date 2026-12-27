@@ -1,6 +1,16 @@
 {
   "publications": [
     {
+      "title": "A Bayesian –optimized explainable XGBoost framework with ROC-Based threshold calibration for cardiovascular risk prediction",
+      "source": "Discover Computing",
+      "date": "2026-12-01",
+      "doi": "10.1007/s10791-026-10876-6",
+      "citations": 0,
+      "eid": "2-s2.0-105061208268",
+      "link": "https://api.elsevier.com/content/abstract/scopus_id/105061208268",
+      "abstract": {}
+    },
+    {
       "title": "Intelligent Plant Disease Diagnosis: Harnessing Machine Learning and Deep Learning for Precision Agriculture",
       "source": "Lecture Notes in Networks and Systems",
       "date": "2026-01-01",
